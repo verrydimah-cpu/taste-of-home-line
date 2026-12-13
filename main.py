@@ -1,6 +1,6 @@
 import os
 
-LINE = "Auntie's fried rice: use yesterday's cold rice, toast shrimp paste in hot oil until the neighbors get hungry, then fold in egg ribbons and kecap manis until the grains caramelize at the edges."
+LINE = "Auntie's nasi goreng: sizzle shrimp paste till the street gets hungry, toss in cold rice and kecap manis, don't stir for 30 seconds, fold in silky egg ribbons—the crispy bits are the inheritance."
 
 
 def main():
